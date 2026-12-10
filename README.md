@@ -60,6 +60,6 @@
 </p>
 
 <!-- Animated Wave Footer -->
-<p align="center">
+<p align="center"> 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1d4ed8,100:0f172a&height=90&section=footer" width="100%" />
 </p>
