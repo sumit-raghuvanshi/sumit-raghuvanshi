@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="hero" />
+  <img src="Assets/hero.png" width="100%" alt="hero" />
 </p>
 
 # Hi, I'm Sumit Raghuvanshi 👋
