@@ -78,6 +78,9 @@ Real-world platforms, data pipelines, and interactive web applications I have bu
 - Open to **Software Developer (SDE)**, **Backend Engineer (Java / Python)**, **Full-Stack Developer**, and **AI Application / Cloud Operations** roles (2026 Fresher)
 - Preferred locations: **Delhi NCR (Noida / Gurugram / Delhi)**, **Chandigarh / Mohali**, **Dehradun**, or **Remote**
 - Learning something new every day and building practical software projects
+<p align="center">
+  <img src="Assets/fleet-desk.png" width="70%" alt="a desk, a lot of terminals, one empty chair" />
+</p>
 
 ## Connect with Me
 
