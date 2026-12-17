@@ -88,12 +88,12 @@ Real-world platforms, data pipelines, and interactive web applications I have bu
 I'm actively looking for entry-level software engineering opportunities—feel free to reach out for roles, referrals, or project collaborations.
 
 <p align="left">
-  <a href="https://linkedin.com/in/sumit-raghuvanshi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sumit-raghuvanshi-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://leetcode.com/sumit-raghuvanshi"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://sumit-raghuvanshi.github.io/3D-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:36sraghuvanshi@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20out-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 📧 36sraghuvanshi@gmail.com  
-🔗 [linkedin.com/in/sumit-raghuvanshi](https://linkedin.com/in/sumit-raghuvanshi)  
+🔗 [linkedin.com/in/sumit-raghuvanshi-dev](https://www.linkedin.com/in/sumit-raghuvanshi-dev/)  
 💻 [github.com/sumit-raghuvanshi](https://github.com/sumit-raghuvanshi)
