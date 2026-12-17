@@ -23,10 +23,10 @@ Builder by mindset, problem-solver by practice, and continuously shipping real-w
 
 Real-world platforms, data pipelines, and interactive web applications I have built and deployed.
 
-- 🛡️ **[SentinelLake](https://github.com/sumit-raghuvanshi)** · automated Cyber Threat Intelligence data platform built with Python, PySpark, Apache Airflow, Kafka, AWS S3, Docker, and PostgreSQL for ETL/ELT ingestion, deduplication, and self-healing recovery
-- 🎵 **[Sangeet](https://github.com/sumit-raghuvanshi)** · real-time social music streaming platform featuring synchronized playback and low-latency WebSocket rooms built with Next.js, TypeScript, Node.js (Fastify), Socket.io, and PostgreSQL/Prisma
-- 🧠 **[Neural Network Visualizer](https://sumit-raghuvanshi.github.io/3D-Portfolio/)** · interactive from-scratch neural network simulator (64-48-32-26 architecture) for handwritten digit and A–Z character recognition with live activation and weight visualization
-- 🌐 **[Developer & 3D Portfolio](https://sumit-raghuvanshi.github.io/3D-Portfolio/)** · personal portfolio showcasing software engineering projects alongside 4+ years of freelance 3D visualization work in Blender and Unreal Engine
+- 🛡️ **[SentinelLake]([https://github.com/sumit-raghuvanshi](https://github.com/sumit-raghuvanshi/SentinelLake))** · automated Cyber Threat Intelligence data platform built with Python, PySpark, Apache Airflow, Kafka, AWS S3, Docker, and PostgreSQL for ETL/ELT ingestion, deduplication, and self-healing recovery
+- 🎵 **[Sangeet]([https://github.com/sumit-raghuvanshi](https://github.com/sumit-raghuvanshi/sangeet-OnWorking))** · real-time social music streaming platform featuring synchronized playback and low-latency WebSocket rooms built with Next.js, TypeScript, Node.js (Fastify), Socket.io, and PostgreSQL/Prisma
+- 🧠 **[Neural Network Visualizer]([https://sumit-raghuvanshi.github.io/3D-Portfolio/](https://sumit-raghuvanshi.github.io/neural-network-visualizer/))** · interactive from-scratch neural network simulator (64-48-32-26 architecture) for handwritten digit and A–Z character recognition with live activation and weight visualization
+- 🌐 **[Developer & 3D Portfolio]([https://sumit-raghuvanshi.github.io/3D-Portfolio/](https://github.com/sumit-raghuvanshi))** · personal portfolio showcasing software engineering projects alongside 4+ years of freelance 3D visualization work in Blender and Unreal Engine
 
 ## Currently Building & Learning
 
