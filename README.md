@@ -2,7 +2,7 @@
   <img src="Assets/hero.png" width="100%" alt="hero" />
 </p>
 
-# Hi, I'm Sumit Raghuvanshi 👋
+# Hi, I'm Sumit Raghuvanshi 👋 
 
 📍 **Chamba · Dehradun · Delhi NCR** · 🤖 **Full-Stack & Backend Developer** · 🚀 **MCA 2026 Graduate**
 
